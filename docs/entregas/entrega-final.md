@@ -91,7 +91,7 @@ Os testes de vetor foram retirados das suítes por estarem fora do escopo. O cat
 | Parte | Josef | Zayra |
 |---|:-:|:-:|
 | Ambiente, Makefile e GitHub Pages | ✅ | ✅ |
-| Analisador léxico e gramática | ✅ | ✅ |
+| Analisador léxico e gramática | | ✅ |
 | Tabela de símbolos e AST | ✅ | |
 | Análise semântica | ✅ | |
 | Código intermediário (TAC) | | ✅ |

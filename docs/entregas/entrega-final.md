@@ -95,10 +95,12 @@ Os testes de vetor foram retirados das suítes por estarem fora do escopo. O cat
 | Tabela de símbolos e AST | ✅ | |
 | Análise semântica | ✅ | |
 | Código intermediário (TAC) | | ✅ |
-| Otimização: simplificação de expressões e código morto (#50, #51) | ✅ | |
-| Código final em Python (PRs #59, #60) | | ✅ |
-| Testes ponta a ponta (PR #61) | ✅ | |
+| Otimização: simplificação de expressões e código morto | ✅ | |
+| Código final em Python | | ✅ |
+| Testes ponta a ponta | ✅ | |
 | Documentação dos pontos de controle | ✅ | ✅ |
+
+> Alguns ajustes foram feitos por ambas as partes, mas o principal segue esta tabela
 
 ---
 

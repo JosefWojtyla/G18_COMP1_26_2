@@ -15,7 +15,7 @@ Ao longo do desenvolvimento serão abordados aspectos relacionados à análise l
 | [**Compilador**](compilador/linguagem-e-escopo.md) | Informações gerais e decisões técnicas |
 | [**Planejamento**](planejamento/visao-geral.md) | Organização do desenvolvimento e acompanhamento das sprints |
 | [**Pontos de controle**](entregas/entrega-01.md) | Registro das entregas realizadas durante o projeto |
-|**Entrega final**| Ainda em desenvolvimento.|
+|**Entrega final**| Finalizada.|
 
 ## Objetivos
 

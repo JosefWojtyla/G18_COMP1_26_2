@@ -92,15 +92,13 @@ Os testes de vetor foram retirados das suítes por estarem fora do escopo. O cat
 |---|:-:|:-:|
 | Ambiente, Makefile e GitHub Pages | ✅ | ✅ |
 | Analisador léxico e gramática | ✅ | ✅ |
-| Tabela de símbolos e AST | ✅ | ✅ |
-| Análise semântica | ✅ | ✅ |
-| Código intermediário (TAC) | ✅ | ✅ |
+| Tabela de símbolos e AST | ✅ | |
+| Análise semântica | ✅ | |
+| Código intermediário (TAC) | | ✅ |
 | Otimização: simplificação de expressões e código morto (#50, #51) | ✅ | |
 | Código final em Python (PRs #59, #60) | | ✅ |
 | Testes ponta a ponta (PR #61) | ✅ | |
 | Documentação dos pontos de controle | ✅ | ✅ |
-
-> Conferir e ajustar a tabela antes da entrega: ela foi montada a partir do histórico de commits e PRs.
 
 ---
 
